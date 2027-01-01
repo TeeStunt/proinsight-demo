@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ProInsight Management System · Live demo</title>
+<meta name="description" content="Try ProInsight Management System in your browser: the back office and the POS till of a demo hardware store. No download, nothing to install.">
+<link rel="icon" href="favicon.png">
+<style>
+  :root { --navy: #0f173c; --blue: #2f6fed; --ink: #1c2440; --mute: #5b6480; --line: #e3e7f2; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: #f5f7fc; }
+  header { background: var(--navy); color: #fff; padding: 56px 20px 80px; text-align: center; }
+  header img { height: 44px; margin-bottom: 18px; background: #fff; padding: 8px 16px; border-radius: 12px; }
+  .label { letter-spacing: .14em; text-transform: uppercase; font-size: 12px; opacity: .75; margin: 0 0 8px; }
+  h1 { font-size: clamp(28px, 5vw, 44px); margin: 0 0 12px; line-height: 1.15; }
+  header p.lead { max-width: 640px; margin: 0 auto; opacity: .85; }
+  main { max-width: 1040px; margin: -48px auto 40px; padding: 0 20px; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+  .card { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 28px; box-shadow: 0 10px 30px rgba(15, 23, 60, .08); display: flex; flex-direction: column; }
+  .card h2 { margin: 0 0 6px; font-size: 22px; }
+  .card p { margin: 0 0 14px; color: var(--mute); }
+  .card ul { margin: 0 0 18px; padding-left: 20px; color: var(--ink); }
+  .card li { margin: 4px 0; }
+  .login { background: #f5f7fc; border: 1px dashed #c9d1e6; border-radius: 10px; padding: 10px 14px; font-size: 14px; margin: auto 0 16px; }
+  .login code { font-weight: 700; color: var(--navy); }
+  .btn { display: inline-block; text-align: center; background: var(--navy); color: #fff; text-decoration: none; font-weight: 600; padding: 13px 20px; border-radius: 999px; }
+  .btn:hover { background: #1c2a66; }
+  .btn.alt { background: #fff; color: var(--navy); border: 1.5px solid var(--navy); margin-top: 8px; }
+  .note { max-width: 760px; margin: 28px auto 0; text-align: center; color: var(--mute); font-size: 14px; }
+  .note a { color: var(--blue); }
+  footer { text-align: center; padding: 20px; color: var(--mute); font-size: 13px; }
+</style></head>
+<body>
+<header>
+  <img src="logo.png" alt="ProInsight Consultancy" onerror="this.remove()">
+  <p class="label">ProInsight Management System</p>
+  <h1>Try it now, in your browser</h1>
+  <p class="lead">Step into <b>Sunrise Hardware</b>, a demo store with two branches, stock, customers, sales, staff and hotel rooms. Nothing to install, and you can't break anything: the demo starts fresh every time.</p>
+</header>
+<main>
+  <div class="cards">
+    <section class="card">
+      <h2>Back office</h2>
+      <p>Where the owner and managers run the business.</p>
+      <ul>
+        <li>Products, stock and branches</li>
+        <li>Quotes, invoices, customers and suppliers</li>
+        <li>Reports, cash-ups and accounts</li>
+        <li>Payroll and hotel rooms</li>
+      </ul>
+      <div class="login">Sign in as the owner: username <code>SUP</code>, password <code>sup12345</code><br><small>Already filled in for you.</small></div>
+      <a class="btn" href="management/">Open the back office</a>
+    </section>
+    <section class="card">
+      <h2>POS till</h2>
+      <p>The till your cashiers use, on a computer, touchscreen or phone.</p>
+      <ul>
+        <li>Find products fast and sell in a few taps</li>
+        <li>Cash, Ecocash, card and more than one currency</li>
+        <li>Receipts, laybys, returns and cash-up</li>
+        <li>Try it on your phone for the phone layout</li>
+      </ul>
+      <div class="login">Sign in as a cashier: username <code>CYNTHIA</code>, password <code>secret123</code><br><small>Already filled in. Enter any opening float, like 20.</small></div>
+      <a class="btn" href="pos/?device=TILL-1">Open the POS till</a>
+    </section>
+  </div>
+  <p class="note">The demo shows the retail side of the system with made-up data. Hotel, tourism, workshops and more are switched on as modules in the full system, with ZIMRA fiscalisation built in.
+    <br><a href="https://proinsightconsultancy.com/forms/pims/">Request a copy</a> · <a href="https://proinsightconsultancy.com/">Back to proinsightconsultancy.com</a></p>
+</main>
+<footer>© ProInsight Consultancy. Demo data only.</footer>
+</body></html>
